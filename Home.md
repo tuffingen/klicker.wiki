@@ -13,3 +13,6 @@ Negativa erfarenheter
 jag hade svårt att förstå javascript, men det är ju förståeligt då jag aldrig hade jobbat med det tidigare. Som jag sa så tappade jag allt mitt arbete, vet inte om det var för jag glömt att pusha/commita eller om github krånglade till det för mig. Allt jag vet är att jag var tvungen att omformatera min dator här hemma och jag skulle gissa att det är anledningen till att allt försvann. Det kändes som ett tag sedan som vi jobbade med webbutveckling så jag behövde refresha mitt minne lite med html och css kod men annars så flöt det på bra.
 Sammanfattning
 Jag är inte alls nöjd med mitt slutresulat, jag tycker den är för simpel och jag hade kunnat gjort mer ifall jag hade haft mer tid på mig. Om jag fick fortsätta så skulle jag göra om själva designen och ha en stor klicker i mitten samt ha 2 "sidebars" med uppgraderingar och liknande. Jag skulle även vilja haft mer tid att studera om javascript och förstå mig på den bättre så hade jag eventuellt kunna göra lite andra ändringar där. Min stösta lärdom från detta projekt är självklart hur viktigt det är att pusha och commita det man gör för annars går det såhär.. 
+
+
+https://tuffingen.github.io/klicker/
